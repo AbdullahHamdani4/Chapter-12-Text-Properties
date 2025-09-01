@@ -1,0 +1,40 @@
+@font-face {
+    font-family: monserat;
+    src: url(Montserrat-Italic-VariableFont_wght.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: monserat;
+    background-color: #111111;
+    color: white;
+}
+nav{
+    height: 3rem;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 0 15px #f5f5f5;
+
+}
+.b{
+    border: 2px dotted white;
+    padding: 1rem;
+    text-transform: capitalize;
+      word-wrap: break-word;
+       margin: 10px 10px;
+}
+ button{
+    color: rgb(229, 192, 123);
+    background-color: black;
+    padding: 1rem;
+    border: 1px solid white;
+ }
+ div{
+    text-align: center;
+ }
